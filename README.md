@@ -1,1 +1,1 @@
-# A-Deep-Learning-Approach-for-Papaya-Disease-recignition
+# A-Deep-Learning-Approach-for-Papaya-Disease-recognition
